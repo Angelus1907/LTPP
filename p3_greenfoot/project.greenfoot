@@ -1,0 +1,9 @@
+class.Crab.image=
+class.Worm.image=
+class.SpecialWorm.image=
+class.Lobster.image=
+class.Whale.image=
+world.lastInstantiated=CrabWorld
+mainWindow.width=1000
+mainWindow.height=700
+version=3.1.0
