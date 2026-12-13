@@ -1,0 +1,13 @@
+resto 12 5                    -- 2
+sumatorio 2 5                 -- 14
+sumatorio 5 2                 -- 0
+reverso [1,2,3,4,5]          -- [5,4,3,2,1]
+reverso "hola"                -- "aloh"
+divisible 10 5               -- True
+divisible 10 3               -- False
+divisores 30                 -- [2,3,5,6,10,15]
+divisores 31                 -- []
+primos 20                    -- [2,3,5,7,11,13,17,19]
+decBin 4                     -- [1,0,0]
+binDec [1,1,1]               -- 7
+sinRep [1,2,1,5,4,2,3]      -- [1,5,4,2,3]
